@@ -1,0 +1,6 @@
+{
+  "name": "Aren Vogue",
+  "description": "Tailored menswear, three-piece suits, blazers, and curated wardrobe essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

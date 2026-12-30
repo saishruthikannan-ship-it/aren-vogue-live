@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #F5F0E8;
+  --text: #292522;
+  --muted: #6E5643;
+  --accent: #3C2415;
+  --accent-soft: #DDD9CE;
+  --olive: #74764A;
+  --card: #F5F0E8;
+  --line: #C6A989;
+  --btn: #3C2415;
+  --btn-text: #F5F0E8;
+  --ph: #DDD9CE;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-head: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mark: "Playfair Display", Georgia, serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-head);
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+.font-mark {
+  font-family: var(--font-mark);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

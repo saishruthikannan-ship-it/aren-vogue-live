@@ -1,0 +1,7 @@
+.aistudio/
+.git/
+public/assets/aistudio/Screenshot_*.png
+*.log
+.DS_Store
+.env*
+!.env.example
